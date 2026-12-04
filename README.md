@@ -1,62 +1,40 @@
-# Caffeine Consumption & Health Awareness among Young People ☕
+# Caffeine Consumption and Health Awareness among Young People
 
-![Status](https://img.shields.io/badge/Status-Completed-success)
-![Methodology](https://img.shields.io/badge/Methodology-Mixed_Methods-blue)
-![Analysis Tool](https://img.shields.io/badge/Tools-SPSS_%7C_Excel-green)
-![Course](https://img.shields.io/badge/Course-General_Psychology-orange)
+Group research project for General Psychology (MM006.Q12), University of Information Technology (UIT), VNU-HCM. Instructor: Dr. Le Thi My Danh. Group 2, November 2025.
 
-**Course:** General Psychology (MM006.Q12)
+We studied what drives caffeine consumption among students living in the University Village area of Ho Chi Minh City, using the Theory of Planned Behavior. The study combined a survey (n = 142, analysed in SPSS) with a focus group, and looked at three factors: health awareness, academic stress and peer influence.
 
-**Institution:** University of Information Technology (UIT) - VNU-HCM
+## Results
 
-**Instructor:** Dr. Le Thi My Danh
+| Hypothesis | Relationship | Result |
+|------------|--------------|--------|
+| H1 | Health awareness → intention to consume | Rejected: knowing the health risks did not lower intention |
+| H2 | Academic stress → intention | Supported |
+| H3 | Peer influence → intention | Supported |
+| H4 | Intention → actual consumption | Supported |
+| H5 | Gender as a moderator | Rejected: no clear difference between male and female students |
 
-## 📖 Abstract
+The full methods, reliability checks (Cronbach's alpha, EFA) and regression results are in the report.
 
-This study investigates the psychosocial factors influencing caffeine consumption among young adults in Vietnam, specifically focusing on university students aged 15–24 living in the University Village area (Ho Chi Minh City).
+## Files
 
-Using a **mixed-methods approach** (Quantitative $n=142$ & Qualitative Focus Group), we applied the **Theory of Planned Behavior (TPB)** to analyze the impact of *Health Awareness, Academic Stress, and Peer Influence* on consumption habits.
+| File | Content |
+|------|---------|
+| `CAFFEIN.sav` | Cleaned SPSS dataset with variable labels |
+| `CAFFEIN.spv` | SPSS output: frequencies, Cronbach's alpha, EFA, regression |
 
-## 🔗 Resources & Data
+Online:
 
-Transparency is key to our research. You can access the full dataset, survey instrument, and final report via the links below:
+- [Final report (PDF)](https://drive.google.com/file/d/17unjrrlDjNm-OOxqfLGZYythzGCv1PUW/view?usp=drive_link)
+- [Raw survey responses (Google Sheets)](https://docs.google.com/spreadsheets/d/1oD_XD6i_IbAmDVxh1QER1TprVIgSXkY4CnyPeGa3ryU/edit?usp=drive_link), exported from Google Forms and arranged for SPSS import
+- [Survey form](https://docs.google.com/forms/d/e/1FAIpQLSfSJ4hf_wrcfhhzQnrEqUr1d_gq3qIsU5N9AOgrDxG3RXSJVg/viewform)
 
-| Resource | Link | Description |
-| :--- | :--- | :--- |
-| **📄 Final Report** | https://drive.google.com/file/d/17unjrrlDjNm-OOxqfLGZYythzGCv1PUW/view?usp=drive_link | The complete academic paper (PDF). |
-| **📊 Raw Dataset** | https://docs.google.com/spreadsheets/d/1oD_XD6i_IbAmDVxh1QER1TprVIgSXkY4CnyPeGa3ryU/edit?usp=drive_link | Full survey responses ($N=142$) used for SPSS analysis. |
-| **📝 Survey Form** | https://docs.google.com/forms/d/e/1FAIpQLSfSJ4hf_wrcfhhzQnrEqUr1d_gq3qIsU5N9AOgrDxG3RXSJVg/viewform | The survey instrument used for data collection. |
+## Group 2
 
-> *Note: The Google Sheet contains the raw data exported directly from Google Forms, formatted for SPSS import.*
-
-## 📂 Project Structure
-
-This repository contains the complete analysis workflow:
-
-* `Raw_Survey_Data`: Raw data exported from Google Forms.
-* `Caffeine_Study_Data.sav`: Cleaned SPSS dataset with variable labels.
-* `Analysis_Output.spv`: SPSS Output logs (Frequency, Cronbach's Alpha, EFA, Regression).
-* `Final_Report.pdf`: Detailed methodology and discussion.
-
-## 🎯 Key Hypotheses & Findings
-
-| Hypothesis | Relationship | Result | Key Insight |
-| :--- | :--- | :--- | :--- |
-| **H1** | Health Awareness $\rightarrow$ Intention | ❌ **Rejected** | Students often ignore health risks when consuming caffeine. |
-| **H2** | Academic Stress $\rightarrow$ Intention | ✅ **Accepted** | High pressure leads to higher caffeine craving. |
-| **H3** | Peer Influence $\rightarrow$ Intention | ✅ **Accepted** | "Coffee culture" and socializing are major drivers. |
-| **H4** | Intention $\rightarrow$ Actual Behavior | ✅ **Accepted** | Strong correlation between planning and drinking. |
-| **H5** | Gender Moderation | ❌ **Rejected** | Males and females show similar consumption patterns. |
-
-## 👥 Contributors (Group 2)
-
-| Student Name | Student ID | Role & Responsibilities |
-| :--- | :--- | :--- |
-| **Nguyen Truong Vu** | 23521812 | **Method & Result Analysis** (SPSS execution, Data interpretation). |
-| **Nguyen Tan An** | 23520017 | **Introduction** (Problem statement, Research objectives). |
-| **Nguyen Dinh Nhat Nguyen** | 23521043 | **Research Methodology** (Research design, Sampling, Instrument). |
-| **Nguyen Minh Dung** | 23520334 | **Discussion & Conclusion** (Implications, Limitations). |
-| **Tran Phi Binh An** | 22520030 | **Literature & Theory Specialist** (TPB Framework, Related studies). |
-
----
-*Ho Chi Minh City, November 2025*
+| Name | Student ID | Part |
+|------|------------|------|
+| Nguyen Truong Vu | 23521812 | Methods and result analysis (SPSS, interpretation) |
+| Nguyen Tan An | 23520017 | Introduction (problem statement, objectives) |
+| Nguyen Dinh Nhat Nguyen | 23521043 | Research methodology (design, sampling, survey instrument) |
+| Nguyen Minh Dung | 23520334 | Discussion and conclusion |
+| Tran Phi Binh An | 22520030 | Literature review and the TPB framework |
