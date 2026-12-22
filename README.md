@@ -38,3 +38,9 @@ Online:
 | Nguyen Dinh Nhat Nguyen | 23521043 | Research methodology (design, sampling, survey instrument) |
 | Nguyen Minh Dung | 23520334 | Discussion and conclusion |
 | Tran Phi Binh An | 22520030 | Literature review and the TPB framework |
+
+## License
+
+Copyright (c) 2026 Nguyen Truong Vu, Nguyen Tan An, Nguyen Dinh Nhat Nguyen, Nguyen Minh Dung and Tran Phi Binh An.
+
+This report is licensed under [CC BY 4.0](LICENSE). You may share and adapt it if you credit the authors.
